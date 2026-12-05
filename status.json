@@ -1,0 +1,16 @@
+{
+ "status": "ok",
+ "updated_at": "2026-12-05T19:13:11.000Z",
+ "components": [
+  {
+   "name": "API",
+   "status": "ok",
+   "uptime_90_days": 100
+  },
+  {
+   "name": "Decisions",
+   "status": "ok",
+   "uptime_90_days": 100
+  }
+ ]
+}
