@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-07T01:51:43.000Z",
+ "latest": {
+  "at": "2026-12-07T01:51:43.000Z",
+  "api": "ok",
+  "decisions": "ok"
+ },
+ "days": {
+  "2026-11-26": {
+   "api": {
+    "ok": 2,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 2,
+    "fail": 0
+   }
+  },
+  "2026-11-27": {
+   "api": {
+    "ok": 6,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 6,
+    "fail": 0
+   }
+  },
+  "2026-11-28": {
+   "api": {
+    "ok": 6,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 6,
+    "fail": 0
+   }
+  },
+  "2026-11-29": {
+   "api": {
+    "ok": 6,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 6,
+    "fail": 0
+   }
+  },
+  "2026-11-30": {
+   "api": {
+    "ok": 5,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 5,
+    "fail": 0
+   }
+  },
+  "2026-12-01": {
+   "api": {
+    "ok": 3,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 3,
+    "fail": 0
+   }
+  },
+  "2026-12-02": {
+   "api": {
+    "ok": 2,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 2,
+    "fail": 0
+   }
+  },
+  "2026-12-03": {
+   "api": {
+    "ok": 2,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 2,
+    "fail": 0
+   }
+  },
+  "2026-12-04": {
+   "api": {
+    "ok": 4,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 4,
+    "fail": 0
+   }
+  },
+  "2026-12-05": {
+   "api": {
+    "ok": 6,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 6,
+    "fail": 0
+   }
+  },
+  "2026-12-06": {
+   "api": {
+    "ok": 6,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 6,
+    "fail": 0
+   }
+  },
+  "2026-12-07": {
+   "api": {
+    "ok": 2,
+    "fail": 0
+   },
+   "decisions": {
+    "ok": 2,
+    "fail": 0
+   }
+  }
+ }
+}
